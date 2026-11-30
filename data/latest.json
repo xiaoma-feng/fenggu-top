@@ -2,7 +2,7 @@
   "meta": {
     "site_name": "锋股top",
     "trade_date": "2026-11-30",
-    "updated_at": "2026-12-01 04:29",
+    "updated_at": "2026-12-01 04:52",
     "market_data_ready_time": "15:30",
     "source": "akshare + eastmoney",
     "data_status": "ok",
@@ -5129,7 +5129,7 @@
       "industry": "汽车零部",
       "seal_amount": 31772641,
       "consecutive_days": 2,
-      "open_times": 9,
+      "open_times": 8,
       "reason": "",
       "limit_days_in_window": 2,
       "limit_days_window": 2,
