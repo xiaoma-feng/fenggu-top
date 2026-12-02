@@ -2,7 +2,7 @@
   "meta": {
     "site_name": "锋股top",
     "trade_date": "2026-12-01",
-    "updated_at": "2026-12-02 13:27",
+    "updated_at": "2026-12-02 14:46",
     "market_data_ready_time": "15:30",
     "source": "akshare + eastmoney",
     "data_status": "ok",
@@ -189,7 +189,7 @@
   },
   "sentiment": {
     "limit_up_count": 65,
-    "limit_down_count": 16,
+    "limit_down_count": 0,
     "broken_limit_count": 38,
     "highest_board": 5,
     "first_board_count": 44,
@@ -203,14 +203,14 @@
     "promotion_rate": 9.29,
     "promoted_stocks": [
       {
-        "code": "002197",
-        "name": "证通电子",
-        "consecutive_days": 5
-      },
-      {
         "code": "000158",
         "name": "常山北明",
         "consecutive_days": 4
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "consecutive_days": 5
       },
       {
         "code": "002261",
@@ -218,14 +218,14 @@
         "consecutive_days": 4
       },
       {
-        "code": "603373",
-        "name": "安邦护卫",
-        "consecutive_days": 4
-      },
-      {
         "code": "000766",
         "name": "通化金马",
         "consecutive_days": 3
+      },
+      {
+        "code": "603373",
+        "name": "安邦护卫",
+        "consecutive_days": 4
       },
       {
         "code": "603608",
@@ -431,6 +431,55 @@
   },
   "limit_ups": [
     {
+      "code": "000158",
+      "name": "常山北明",
+      "change_pct": 10.0,
+      "latest_price": 18.48,
+      "turnover_amount": 272314368,
+      "float_market_cap": 29395094559.600002,
+      "total_market_cap": 29542436985.600002,
+      "turnover_rate": 0.9263939261436462,
+      "first_limit_time": "09:25:00",
+      "last_limit_time": "09:25:00",
+      "concept": "华为鲲鹏、智算中心（AIDC）、算力租赁、AI应用、腾讯概念、智谱AI概念、信创、国资云概念、鸿蒙概念、数据中心、华为概念、冷链物流、百度概念、雄安新区、车联网(车路云)、区块链、人工智能、国产软件、央国企改革、网络安全、大数据、智慧城市、云计算、创投",
+      "industry": "IT服务Ⅱ",
+      "seal_amount": 2220768839,
+      "consecutive_days": 4,
+      "open_times": 0,
+      "reason": "",
+      "limit_days_in_window": 10,
+      "limit_days_window": 5,
+      "limit_stats": "10/5",
+      "market_board": "主板",
+      "themes": [
+        "华为鲲鹏",
+        "智算中心（AIDC）",
+        "算力租赁",
+        "AI应用",
+        "腾讯概念",
+        "智谱AI概念",
+        "信创",
+        "国资云概念",
+        "鸿蒙概念",
+        "数据中心",
+        "华为概念",
+        "冷链物流",
+        "百度概念",
+        "雄安新区",
+        "车联网(车路云)",
+        "区块链",
+        "人工智能",
+        "国产软件",
+        "央国企改革",
+        "网络安全",
+        "大数据",
+        "智慧城市",
+        "云计算",
+        "创投"
+      ],
+      "theme": "华为鲲鹏、智算中心（AIDC）、算力租赁、AI应用、腾讯概念、智谱AI概念、信创、国资云概念、鸿蒙概念、数据中心、华为概念、冷链物流、百度概念、雄安新区、车联网(车路云)、区块链、人工智能、国产软件、央国企改革、网络安全、大数据、智慧城市、云计算、创投"
+    },
+    {
       "code": "002197",
       "name": "证通电子",
       "change_pct": 9.953161239624023,
@@ -491,55 +540,6 @@
       "theme": "智算中心（AIDC）、算力租赁、DeepSeek概念、数据要素、算力概念、数字水印、信创、机器人概念、智慧灯杆、东数西算、数字经济、数据安全、职业教育、鸿蒙概念、抖音概念(字节概念)、数据中心、数字货币、垃圾分类、边缘计算、华为概念、百度概念、芯片概念、区块链、人工智能、PPP模式、充电桩、国产软件、阿里概念、粤港自贸、彩票概念、互联网金融、智慧城市、云计算、移动支付、深圳特区"
     },
     {
-      "code": "000158",
-      "name": "常山北明",
-      "change_pct": 10.0,
-      "latest_price": 18.48,
-      "turnover_amount": 272314368,
-      "float_market_cap": 29395094559.600002,
-      "total_market_cap": 29542436985.600002,
-      "turnover_rate": 0.9263939261436462,
-      "first_limit_time": "09:25:00",
-      "last_limit_time": "09:25:00",
-      "concept": "华为鲲鹏、智算中心（AIDC）、算力租赁、AI应用、腾讯概念、智谱AI概念、信创、国资云概念、鸿蒙概念、数据中心、华为概念、冷链物流、百度概念、雄安新区、车联网(车路云)、区块链、人工智能、国产软件、央国企改革、网络安全、大数据、智慧城市、云计算、创投",
-      "industry": "IT服务Ⅱ",
-      "seal_amount": 2220768839,
-      "consecutive_days": 4,
-      "open_times": 0,
-      "reason": "",
-      "limit_days_in_window": 10,
-      "limit_days_window": 5,
-      "limit_stats": "10/5",
-      "market_board": "主板",
-      "themes": [
-        "华为鲲鹏",
-        "智算中心（AIDC）",
-        "算力租赁",
-        "AI应用",
-        "腾讯概念",
-        "智谱AI概念",
-        "信创",
-        "国资云概念",
-        "鸿蒙概念",
-        "数据中心",
-        "华为概念",
-        "冷链物流",
-        "百度概念",
-        "雄安新区",
-        "车联网(车路云)",
-        "区块链",
-        "人工智能",
-        "国产软件",
-        "央国企改革",
-        "网络安全",
-        "大数据",
-        "智慧城市",
-        "云计算",
-        "创投"
-      ],
-      "theme": "华为鲲鹏、智算中心（AIDC）、算力租赁、AI应用、腾讯概念、智谱AI概念、信创、国资云概念、鸿蒙概念、数据中心、华为概念、冷链物流、百度概念、雄安新区、车联网(车路云)、区块链、人工智能、国产软件、央国企改革、网络安全、大数据、智慧城市、云计算、创投"
-    },
-    {
       "code": "002261",
       "name": "拓维信息",
       "change_pct": 10.011824607849121,
@@ -583,38 +583,6 @@
       "theme": "华为鲲鹏、DeepSeek概念、液冷服务器、信创、机器人概念、东数西算、华为欧拉、鸿蒙概念、智慧政务、边缘计算、华为概念、车联网(车路云)、人工智能、阿里概念、在线教育、大数据、云计算、游戏概念"
     },
     {
-      "code": "603373",
-      "name": "安邦护卫",
-      "change_pct": 10.005040168762207,
-      "latest_price": 43.65,
-      "turnover_amount": 14466920,
-      "float_market_cap": 2776233891.15,
-      "total_market_cap": 6570967767.75,
-      "turnover_rate": 0.5210987329483032,
-      "first_limit_time": "09:25:00",
-      "last_limit_time": "09:25:00",
-      "concept": "低空经济、智慧政务、无人机、国产软件、阿里概念、央国企改革、安防概念",
-      "industry": "专业服务",
-      "seal_amount": 46621255,
-      "consecutive_days": 4,
-      "open_times": 0,
-      "reason": "",
-      "limit_days_in_window": 4,
-      "limit_days_window": 4,
-      "limit_stats": "4/4",
-      "market_board": "主板",
-      "themes": [
-        "低空经济",
-        "智慧政务",
-        "无人机",
-        "国产软件",
-        "阿里概念",
-        "央国企改革",
-        "安防概念"
-      ],
-      "theme": "低空经济、智慧政务、无人机、国产软件、阿里概念、央国企改革、安防概念"
-    },
-    {
       "code": "000766",
       "name": "通化金马",
       "change_pct": 10.034602165222168,
@@ -645,6 +613,38 @@
         "中药概念"
       ],
       "theme": "病原体防治、创新药、肝炎概念、CRO、阿兹海默、工业大麻、中药概念"
+    },
+    {
+      "code": "603373",
+      "name": "安邦护卫",
+      "change_pct": 10.005040168762207,
+      "latest_price": 43.65,
+      "turnover_amount": 14466920,
+      "float_market_cap": 2776233891.15,
+      "total_market_cap": 6570967767.75,
+      "turnover_rate": 0.5210987329483032,
+      "first_limit_time": "09:25:00",
+      "last_limit_time": "09:25:00",
+      "concept": "低空经济、智慧政务、无人机、国产软件、阿里概念、央国企改革、安防概念",
+      "industry": "专业服务",
+      "seal_amount": 46621255,
+      "consecutive_days": 4,
+      "open_times": 0,
+      "reason": "",
+      "limit_days_in_window": 4,
+      "limit_days_window": 4,
+      "limit_stats": "4/4",
+      "market_board": "主板",
+      "themes": [
+        "低空经济",
+        "智慧政务",
+        "无人机",
+        "国产软件",
+        "阿里概念",
+        "央国企改革",
+        "安防概念"
+      ],
+      "theme": "低空经济、智慧政务、无人机、国产软件、阿里概念、央国企改革、安防概念"
     },
     {
       "code": "600743",
@@ -2922,6 +2922,34 @@
       "theme": "病原体防治、新消费、合成生物、幽门螺杆菌概念、宠物经济"
     },
     {
+      "code": "300381",
+      "name": "溢多利",
+      "change_pct": 10.805500984191895,
+      "latest_price": 5.64,
+      "limit_price": 6.11,
+      "turnover_amount": 357226624,
+      "float_market_cap": 2698475901.3599997,
+      "total_market_cap": 2708180547.8399997,
+      "turnover_rate": 12.691878318786621,
+      "speed": 0.0,
+      "amplitude": 14.341846466064453,
+      "first_limit_time": "09:38:48",
+      "open_times": 1,
+      "concept": "合成生物、粤港自贸、生态农业",
+      "industry": "化学制药",
+      "reason": "",
+      "limit_days_in_window": 0,
+      "limit_days_window": 0,
+      "limit_stats": "0/0",
+      "market_board": "创业板",
+      "themes": [
+        "合成生物",
+        "粤港自贸",
+        "生态农业"
+      ],
+      "theme": "合成生物、粤港自贸、生态农业"
+    },
+    {
       "code": "002038",
       "name": "双鹭药业",
       "change_pct": 3.346456527709961,
@@ -2967,34 +2995,6 @@
         "创投"
       ],
       "theme": "医药电商、特色药、病原体防治、减肥药、创新药、肝炎概念、幽门螺杆菌概念、化妆品概念、肝素概念、辅助生殖、长寿药、流感、阿兹海默、医美概念、工业大麻、互联网医疗、单抗概念、免疫治疗、基因测序、病毒防治、生物疫苗、创投"
-    },
-    {
-      "code": "300381",
-      "name": "溢多利",
-      "change_pct": 10.805500984191895,
-      "latest_price": 5.64,
-      "limit_price": 6.11,
-      "turnover_amount": 357226624,
-      "float_market_cap": 2698475901.3599997,
-      "total_market_cap": 2708180547.8399997,
-      "turnover_rate": 12.691878318786621,
-      "speed": 0.0,
-      "amplitude": 14.341846466064453,
-      "first_limit_time": "09:38:48",
-      "open_times": 1,
-      "concept": "合成生物、粤港自贸、生态农业",
-      "industry": "化学制药",
-      "reason": "",
-      "limit_days_in_window": 0,
-      "limit_days_window": 0,
-      "limit_stats": "0/0",
-      "market_board": "创业板",
-      "themes": [
-        "合成生物",
-        "粤港自贸",
-        "生态农业"
-      ],
-      "theme": "合成生物、粤港自贸、生态农业"
     },
     {
       "code": "920685",
@@ -3917,535 +3917,7 @@
       "theme": "福建自贸区、电池技术、可控核聚变、机器人概念、动力电池回收、固态电池、MLCC、氢能源、独角兽、小金属概念、央国企改革、光伏概念、稀土永磁、锂电池概念、新材料、稀缺资源"
     }
   ],
-  "limit_downs": [
-    {
-      "code": "600671",
-      "name": "天目药业",
-      "change_pct": -10.021023750305176,
-      "latest_price": 12.84,
-      "turnover_amount": 177189302,
-      "float_market_cap": 1563533643.72,
-      "total_market_cap": 1563640883.4,
-      "pe_dynamic": 144.6735076904297,
-      "turnover_rate": 11.22981071472168,
-      "seal_amount": 104004,
-      "last_limit_time": "14:54:34",
-      "board_turnover_amount": 73205974,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 31,
-      "concept": "特色药、央国企改革、独家药品、养老概念、中药概念",
-      "industry": "中药Ⅱ",
-      "down_count_30d": 1,
-      "down_stats": "30/1",
-      "market_board": "主板",
-      "themes": [
-        "特色药",
-        "央国企改革",
-        "独家药品",
-        "养老概念",
-        "中药概念"
-      ],
-      "theme": "特色药、央国企改革、独家药品、养老概念、中药概念"
-    },
-    {
-      "code": "002651",
-      "name": "利君股份",
-      "change_pct": -9.960552215576172,
-      "latest_price": 9.13,
-      "turnover_amount": 840524000,
-      "float_market_cap": 5162683042.330001,
-      "total_market_cap": 9435489800.0,
-      "pe_dynamic": 640.6973876953125,
-      "turnover_rate": 15.948427200317383,
-      "seal_amount": 27734201,
-      "last_limit_time": "14:18:09",
-      "board_turnover_amount": 345237755,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 10,
-      "concept": "高端装备、低空经济、商业航天、大飞机、西部大开发、节能环保、军工",
-      "industry": "航空装备",
-      "down_count_30d": 1,
-      "down_stats": "30/1",
-      "market_board": "主板",
-      "themes": [
-        "高端装备",
-        "低空经济",
-        "商业航天",
-        "大飞机",
-        "西部大开发",
-        "节能环保",
-        "军工"
-      ],
-      "theme": "高端装备、低空经济、商业航天、大飞机、西部大开发、节能环保、军工"
-    },
-    {
-      "code": "002144",
-      "name": "宏达高科",
-      "change_pct": -10.008271217346191,
-      "latest_price": 10.88,
-      "turnover_amount": 277086560,
-      "float_market_cap": 1497732106.88,
-      "total_market_cap": 1923176304.64,
-      "pe_dynamic": 56.74551773071289,
-      "turnover_rate": 18.403600692749023,
-      "seal_amount": 28348394,
-      "last_limit_time": "14:17:27",
-      "board_turnover_amount": 627177039,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 12,
-      "concept": "碳纤维、机器人概念、人工智能、医疗器械概念、军工",
-      "industry": "纺织制造",
-      "down_count_30d": 1,
-      "down_stats": "30/1",
-      "market_board": "主板",
-      "themes": [
-        "碳纤维",
-        "机器人概念",
-        "人工智能",
-        "医疗器械概念",
-        "军工"
-      ],
-      "theme": "碳纤维、机器人概念、人工智能、医疗器械概念、军工"
-    },
-    {
-      "code": "601188",
-      "name": "龙江交通",
-      "change_pct": -10.093896865844727,
-      "latest_price": 3.83,
-      "turnover_amount": 772957296,
-      "float_market_cap": 4999949774.45,
-      "total_market_cap": 4999949793.6,
-      "pe_dynamic": 21.761430740356445,
-      "turnover_rate": 15.218503952026367,
-      "seal_amount": 49228522,
-      "last_limit_time": "13:17:18",
-      "board_turnover_amount": 140972609,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 1,
-      "concept": "冰雪经济、绿色电力、东北振兴、央国企改革、石墨烯、光伏概念、稀缺资源、新能源",
-      "industry": "铁路公路",
-      "down_count_30d": 2,
-      "down_stats": "30/2",
-      "market_board": "主板",
-      "themes": [
-        "冰雪经济",
-        "绿色电力",
-        "东北振兴",
-        "央国企改革",
-        "石墨烯",
-        "光伏概念",
-        "稀缺资源",
-        "新能源"
-      ],
-      "theme": "冰雪经济、绿色电力、东北振兴、央国企改革、石墨烯、光伏概念、稀缺资源、新能源"
-    },
-    {
-      "code": "600467",
-      "name": "好当家",
-      "change_pct": -10.047846794128418,
-      "latest_price": 3.76,
-      "turnover_amount": 1341986688,
-      "float_market_cap": 5493338583.04,
-      "total_market_cap": 5493338583.04,
-      "pe_dynamic": 126.98358154296875,
-      "turnover_rate": 23.820575714111328,
-      "seal_amount": 57413041,
-      "last_limit_time": "13:54:10",
-      "board_turnover_amount": 1201215243,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 5,
-      "concept": "中韩自贸区、预制菜概念、水产概念、流感、白酒、乡村振兴、海洋经济",
-      "industry": "渔业",
-      "down_count_30d": 1,
-      "down_stats": "30/1",
-      "market_board": "主板",
-      "themes": [
-        "中韩自贸区",
-        "预制菜概念",
-        "水产概念",
-        "流感",
-        "白酒",
-        "乡村振兴",
-        "海洋经济"
-      ],
-      "theme": "中韩自贸区、预制菜概念、水产概念、流感、白酒、乡村振兴、海洋经济"
-    },
-    {
-      "code": "600156",
-      "name": "华升股份",
-      "change_pct": -10.028382301330566,
-      "latest_price": 9.51,
-      "turnover_amount": 544526192,
-      "float_market_cap": 3824072776.02,
-      "total_market_cap": 3824072795.04,
-      "pe_dynamic": -78.8243637084961,
-      "turnover_rate": 13.65987777709961,
-      "seal_amount": 59956879,
-      "last_limit_time": "13:15:40",
-      "board_turnover_amount": 58965804,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 1,
-      "concept": "算力租赁、并购重组概念、液冷服务器、算力概念、数据中心、贬值受益、央国企改革、医疗器械概念、电商概念",
-      "industry": "纺织制造",
-      "down_count_30d": 1,
-      "down_stats": "30/1",
-      "market_board": "主板",
-      "themes": [
-        "算力租赁",
-        "并购重组概念",
-        "液冷服务器",
-        "算力概念",
-        "数据中心",
-        "贬值受益",
-        "央国企改革",
-        "医疗器械概念",
-        "电商概念"
-      ],
-      "theme": "算力租赁、并购重组概念、液冷服务器、算力概念、数据中心、贬值受益、央国企改革、医疗器械概念、电商概念"
-    },
-    {
-      "code": "600814",
-      "name": "杭州解百",
-      "change_pct": -9.950248718261719,
-      "latest_price": 9.05,
-      "turnover_amount": 912852432,
-      "float_market_cap": 6652461311.900001,
-      "total_market_cap": 6652461257.6,
-      "pe_dynamic": 24.660741806030273,
-      "turnover_rate": 13.238447189331055,
-      "seal_amount": 65331624,
-      "last_limit_time": "13:25:25",
-      "board_turnover_amount": 2317643934,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 7,
-      "concept": "零售概念、退税商店、医美概念、新零售、体育产业、央国企改革、电商概念",
-      "industry": "一般零售",
-      "down_count_30d": 1,
-      "down_stats": "30/1",
-      "market_board": "主板",
-      "themes": [
-        "零售概念",
-        "退税商店",
-        "医美概念",
-        "新零售",
-        "体育产业",
-        "央国企改革",
-        "电商概念"
-      ],
-      "theme": "零售概念、退税商店、医美概念、新零售、体育产业、央国企改革、电商概念"
-    },
-    {
-      "code": "002548",
-      "name": "金新农",
-      "change_pct": -9.90476131439209,
-      "latest_price": 4.73,
-      "turnover_amount": 591217824,
-      "float_market_cap": 3805150157.1600003,
-      "total_market_cap": 3917261430.7200003,
-      "pe_dynamic": -5.42470121383667,
-      "turnover_rate": 15.3104829788208,
-      "seal_amount": 85383902,
-      "last_limit_time": "11:10:21",
-      "board_turnover_amount": 189168010,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 16,
-      "concept": "猪肉概念、深圳特区",
-      "industry": "饲料",
-      "down_count_30d": 1,
-      "down_stats": "30/1",
-      "market_board": "主板",
-      "themes": [
-        "猪肉概念",
-        "深圳特区"
-      ],
-      "theme": "猪肉概念、深圳特区"
-    },
-    {
-      "code": "600103",
-      "name": "青山纸业",
-      "change_pct": -10.023866653442383,
-      "latest_price": 3.77,
-      "turnover_amount": 1564966128,
-      "float_market_cap": 8340480507.19,
-      "total_market_cap": 8340480480.8,
-      "pe_dynamic": 95.36894989013672,
-      "turnover_rate": 18.31298065185547,
-      "seal_amount": 128819101,
-      "last_limit_time": "13:16:01",
-      "board_turnover_amount": 126433734,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 0,
-      "concept": "通信技术、光通信模块、5G概念、央国企改革、中药概念、节能环保",
-      "industry": "造纸",
-      "down_count_30d": 1,
-      "down_stats": "30/1",
-      "market_board": "主板",
-      "themes": [
-        "通信技术",
-        "光通信模块",
-        "5G概念",
-        "央国企改革",
-        "中药概念",
-        "节能环保"
-      ],
-      "theme": "通信技术、光通信模块、5G概念、央国企改革、中药概念、节能环保"
-    },
-    {
-      "code": "002148",
-      "name": "北纬科技",
-      "change_pct": -9.981851577758789,
-      "latest_price": 9.92,
-      "turnover_amount": 1237968064,
-      "float_market_cap": 4474183981.12,
-      "total_market_cap": 5542813173.76,
-      "pe_dynamic": 703.31201171875,
-      "turnover_rate": 26.57626724243164,
-      "seal_amount": 139447830,
-      "last_limit_time": "13:12:21",
-      "board_turnover_amount": 453674046,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 2,
-      "concept": "通信技术、低空经济、机器人概念、数字经济、抖音概念(字节概念)、车联网(车路云)、芯片概念、智能驾驶、5G概念、无人机、安防概念、大数据、物联网、游戏概念、创投",
-      "industry": "通信服务",
-      "down_count_30d": 2,
-      "down_stats": "30/2",
-      "market_board": "主板",
-      "themes": [
-        "通信技术",
-        "低空经济",
-        "机器人概念",
-        "数字经济",
-        "抖音概念(字节概念)",
-        "车联网(车路云)",
-        "芯片概念",
-        "智能驾驶",
-        "5G概念",
-        "无人机",
-        "安防概念",
-        "大数据",
-        "物联网",
-        "游戏概念",
-        "创投"
-      ],
-      "theme": "通信技术、低空经济、机器人概念、数字经济、抖音概念(字节概念)、车联网(车路云)、芯片概念、智能驾驶、5G概念、无人机、安防概念、大数据、物联网、游戏概念、创投"
-    },
-    {
-      "code": "600825",
-      "name": "新华传媒",
-      "change_pct": -10.0,
-      "latest_price": 12.24,
-      "turnover_amount": 1835945648,
-      "float_market_cap": 12789427284.0,
-      "total_market_cap": 12789427357.44,
-      "pe_dynamic": 556.2774658203125,
-      "turnover_rate": 13.66915225982666,
-      "seal_amount": 193429160,
-      "last_limit_time": "13:11:47",
-      "board_turnover_amount": 10609318521,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 0,
-      "concept": "并购重组概念、AI语料、独角兽、央国企改革、电商概念、创投",
-      "industry": "出版",
-      "down_count_30d": 4,
-      "down_stats": "30/4",
-      "market_board": "主板",
-      "themes": [
-        "并购重组概念",
-        "AI语料",
-        "独角兽",
-        "央国企改革",
-        "电商概念",
-        "创投"
-      ],
-      "theme": "并购重组概念、AI语料、独角兽、央国企改革、电商概念、创投"
-    },
-    {
-      "code": "002685",
-      "name": "华东重机",
-      "change_pct": -10.048425674438477,
-      "latest_price": 7.43,
-      "turnover_amount": 1799072208,
-      "float_market_cap": 7486388617.88,
-      "total_market_cap": 7487141455.2,
-      "pe_dynamic": 88.76930236816406,
-      "turnover_rate": 23.130905151367188,
-      "seal_amount": 238990006,
-      "last_limit_time": "13:05:18",
-      "board_turnover_amount": 935527889,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 0,
-      "concept": "TOPCon电池、半导体概念、传感器、氢能源、芯片概念",
-      "industry": "工程机械",
-      "down_count_30d": 1,
-      "down_stats": "30/1",
-      "market_board": "主板",
-      "themes": [
-        "TOPCon电池",
-        "半导体概念",
-        "传感器",
-        "氢能源",
-        "芯片概念"
-      ],
-      "theme": "TOPCon电池、半导体概念、传感器、氢能源、芯片概念"
-    },
-    {
-      "code": "000530",
-      "name": "冰山冷热",
-      "change_pct": -10.012516021728516,
-      "latest_price": 14.38,
-      "turnover_amount": 1911367424,
-      "float_market_cap": 8629678505.5,
-      "total_market_cap": 12125395922.560001,
-      "pe_dynamic": 148.32078552246094,
-      "turnover_rate": 21.74580192565918,
-      "seal_amount": 333794642,
-      "last_limit_time": "10:59:06",
-      "board_turnover_amount": 3808199182,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 5,
-      "concept": "冰雪经济、空气能热泵、汽车热管理、储能概念、碳交易、边缘计算、冷链物流、体育产业、大数据、海洋经济、海工装备、核能核电、物联网、军工",
-      "industry": "通用设备",
-      "down_count_30d": 2,
-      "down_stats": "30/2",
-      "market_board": "主板",
-      "themes": [
-        "冰雪经济",
-        "空气能热泵",
-        "汽车热管理",
-        "储能概念",
-        "碳交易",
-        "边缘计算",
-        "冷链物流",
-        "体育产业",
-        "大数据",
-        "海洋经济",
-        "海工装备",
-        "核能核电",
-        "物联网",
-        "军工"
-      ],
-      "theme": "冰雪经济、空气能热泵、汽车热管理、储能概念、碳交易、边缘计算、冷链物流、体育产业、大数据、海洋经济、海工装备、核能核电、物联网、军工"
-    },
-    {
-      "code": "603960",
-      "name": "克来机电",
-      "change_pct": -9.9873046875,
-      "latest_price": 21.27,
-      "turnover_amount": 245924058,
-      "float_market_cap": 5576949333.0,
-      "total_market_cap": 5576949333.0,
-      "pe_dynamic": -767.59326171875,
-      "turnover_rate": 4.404468536376953,
-      "seal_amount": 447554236,
-      "last_limit_time": "09:30:54",
-      "board_turnover_amount": 3901922135,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 1,
-      "concept": "汽车电子、高端装备、机器人概念、华为汽车、氢能源、新能源车、智能驾驶",
-      "industry": "汽车零部",
-      "down_count_30d": 1,
-      "down_stats": "30/1",
-      "market_board": "主板",
-      "themes": [
-        "汽车电子",
-        "高端装备",
-        "机器人概念",
-        "华为汽车",
-        "氢能源",
-        "新能源车",
-        "智能驾驶"
-      ],
-      "theme": "汽车电子、高端装备、机器人概念、华为汽车、氢能源、新能源车、智能驾驶"
-    },
-    {
-      "code": "002242",
-      "name": "九阳股份",
-      "change_pct": -10.0064697265625,
-      "latest_price": 41.73,
-      "turnover_amount": 2767191024,
-      "float_market_cap": 31788479531.249996,
-      "total_market_cap": 31840699743.839996,
-      "pe_dynamic": 331.7223205566406,
-      "turnover_rate": 8.670029640197754,
-      "seal_amount": 527028993,
-      "last_limit_time": "13:00:33",
-      "board_turnover_amount": 9095530344,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 8,
-      "concept": "机器人概念、净水概念、智能家居、电商概念",
-      "industry": "小家电",
-      "down_count_30d": 2,
-      "down_stats": "30/2",
-      "market_board": "主板",
-      "themes": [
-        "机器人概念",
-        "净水概念",
-        "智能家居",
-        "电商概念"
-      ],
-      "theme": "机器人概念、净水概念、智能家居、电商概念"
-    },
-    {
-      "code": "002771",
-      "name": "真视通",
-      "change_pct": -9.981684684753418,
-      "latest_price": 19.66,
-      "turnover_amount": 80718062,
-      "float_market_cap": 3550445699.3,
-      "total_market_cap": 4123962206.0,
-      "pe_dynamic": -85.70799255371094,
-      "turnover_rate": 2.2734627723693848,
-      "seal_amount": 781194975,
-      "last_limit_time": "09:25:00",
-      "board_turnover_amount": 1486852378,
-      "consecutive_days": 1,
-      "consecutive_down_days": 1,
-      "open_times": 0,
-      "concept": "智算中心（AIDC）、算力租赁、AI制药（医疗）、液冷服务器、算力概念、信创、钠离子电池、数据中心、华为概念、工业互联网、军民融合、人工智能、虚拟现实、充电桩、在线教育、网络安全、大数据、云计算、物联网、军工",
-      "industry": "IT服务Ⅱ",
-      "down_count_30d": 1,
-      "down_stats": "30/1",
-      "market_board": "主板",
-      "themes": [
-        "智算中心（AIDC）",
-        "算力租赁",
-        "AI制药（医疗）",
-        "液冷服务器",
-        "算力概念",
-        "信创",
-        "钠离子电池",
-        "数据中心",
-        "华为概念",
-        "工业互联网",
-        "军民融合",
-        "人工智能",
-        "虚拟现实",
-        "充电桩",
-        "在线教育",
-        "网络安全",
-        "大数据",
-        "云计算",
-        "物联网",
-        "军工"
-      ],
-      "theme": "智算中心（AIDC）、算力租赁、AI制药（医疗）、液冷服务器、算力概念、信创、钠离子电池、数据中心、华为概念、工业互联网、军民融合、人工智能、虚拟现实、充电桩、在线教育、网络安全、大数据、云计算、物联网、军工"
-    }
-  ],
+  "limit_downs": [],
   "strong_stocks": [
     {
       "code": "300984",
@@ -12775,7 +12247,7 @@
       "first_down_date": "2026-12-01",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "603030",
@@ -12911,7 +12383,7 @@
       "first_down_date": "2026-10-26",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "600261",
@@ -13051,7 +12523,7 @@
       "first_down_date": "2026-10-15",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "603324",
@@ -13187,7 +12659,7 @@
       "first_down_date": "2026-11-18",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "002164",
@@ -13487,7 +12959,7 @@
       "first_down_date": "2026-12-01",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "002148",
@@ -13521,7 +12993,7 @@
       "first_down_date": "2026-07-07",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "002685",
@@ -13553,7 +13025,7 @@
       "first_down_date": "2026-12-01",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "603960",
@@ -13585,7 +13057,7 @@
       "first_down_date": "2026-12-01",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "605287",
@@ -14429,7 +13901,7 @@
       "first_down_date": "2026-12-01",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "002861",
@@ -15298,7 +14770,7 @@
       "first_down_date": "2026-12-01",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "002199",
@@ -15726,7 +15198,7 @@
       "first_down_date": "2026-12-01",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "605018",
@@ -15794,7 +15266,7 @@
       "first_down_date": "2026-09-30",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "603373",
@@ -16304,7 +15776,7 @@
       "first_down_date": "2026-12-01",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "000823",
@@ -18905,7 +18377,7 @@
       "first_down_date": "2026-12-01",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "002222",
@@ -19733,7 +19205,7 @@
       "first_down_date": "2026-10-22",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "603928",
@@ -58164,7 +57636,7 @@
       "first_down_date": "2026-10-16",
       "last_down_date": "2026-12-01",
       "is_limit_today": false,
-      "is_down_today": true
+      "is_down_today": false
     },
     {
       "code": "600703",
