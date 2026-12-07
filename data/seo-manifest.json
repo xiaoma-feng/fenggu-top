@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-04T18:51:34+00:00",
-  "trade_date": "2026-12-04",
+  "generated_at": "2026-12-07T21:00:34+00:00",
+  "trade_date": "2026-12-07",
   "archive_start": "2026-06-17",
   "counts": {
     "industry": 125,
     "industry_index": 1,
-    "limit_up_daily": 122,
+    "limit_up_daily": 123,
     "limit_up_index": 1,
-    "review_daily": 122,
+    "review_daily": 123,
     "review_index": 1,
     "stock": 5593,
     "stock_index": 32,
     "theme": 483,
     "theme_index": 1
   },
-  "total_pages": 6481,
-  "internal_links": 294808,
+  "total_pages": 6483,
+  "internal_links": 295219,
   "stock_count": 5593,
   "industry_count": 125,
   "theme_count": 483,
-  "trading_day_count": 122,
-  "sitemap_urls": 6482
+  "trading_day_count": 123,
+  "sitemap_urls": 6484
 }
