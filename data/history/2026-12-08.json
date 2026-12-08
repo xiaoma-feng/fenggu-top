@@ -2,7 +2,7 @@
   "meta": {
     "site_name": "锋股top",
     "trade_date": "2026-12-08",
-    "updated_at": "2026-12-09 03:44",
+    "updated_at": "2026-12-09 04:04",
     "market_data_ready_time": "15:30",
     "source": "akshare + eastmoney",
     "data_status": "ok",
@@ -4491,7 +4491,7 @@
       "speed": 0.0,
       "amplitude": 11.576065063476562,
       "first_limit_time": "11:29:27",
-      "open_times": 5,
+      "open_times": 6,
       "concept": "油气资源、天然气",
       "industry": "燃气Ⅱ",
       "reason": "",
