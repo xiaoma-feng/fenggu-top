@@ -2,7 +2,7 @@
   "meta": {
     "site_name": "锋股top",
     "trade_date": "2026-12-21",
-    "updated_at": "2026-12-22 02:50",
+    "updated_at": "2026-12-22 03:43",
     "market_data_ready_time": "15:30",
     "source": "akshare + eastmoney",
     "data_status": "ok",
@@ -4695,7 +4695,7 @@
       "board_turnover_amount": 107830671,
       "consecutive_days": 1,
       "consecutive_down_days": 1,
-      "open_times": 5,
+      "open_times": 6,
       "concept": "小红书概念、社区团购、拼多多概念、网红经济、增强现实、虚拟现实、电商概念、婴童概念",
       "industry": "互联网电",
       "down_count_30d": 1,
