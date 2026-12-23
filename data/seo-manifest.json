@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:11:49+00:00",
+  "generated_at": "2026-12-23T15:34:49+00:00",
   "trade_date": "2026-12-23",
   "archive_start": "2026-06-17",
   "counts": {
@@ -9,16 +9,16 @@
     "limit_up_index": 1,
     "review_daily": 135,
     "review_index": 1,
-    "stock": 5561,
-    "stock_index": 31,
+    "stock": 5597,
+    "stock_index": 32,
     "theme": 487,
     "theme_index": 1
   },
-  "total_pages": 6478,
-  "internal_links": 301218,
-  "stock_count": 5561,
+  "total_pages": 6515,
+  "internal_links": 302133,
+  "stock_count": 5597,
   "industry_count": 125,
   "theme_count": 487,
   "trading_day_count": 135,
-  "sitemap_urls": 6479
+  "sitemap_urls": 6516
 }
