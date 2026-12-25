@@ -2,7 +2,7 @@
   "meta": {
     "site_name": "锋股top",
     "trade_date": "2026-12-25",
-    "updated_at": "2026-12-25 23:30",
+    "updated_at": "2026-12-26 00:26",
     "market_data_ready_time": "15:30",
     "source": "akshare + eastmoney",
     "data_status": "ok",
@@ -3716,7 +3716,7 @@
       "turnover_rate": 22.291757583618164,
       "seal_amount": 220171317,
       "last_limit_time": "10:36:36",
-      "board_turnover_amount": 369023946,
+      "board_turnover_amount": 363163590,
       "consecutive_days": 1,
       "consecutive_down_days": 1,
       "open_times": 7,
