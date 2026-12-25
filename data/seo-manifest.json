@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:10:27+00:00",
+  "generated_at": "2026-12-25T15:31:39+00:00",
   "trade_date": "2026-12-25",
   "archive_start": "2026-06-17",
   "counts": {
@@ -15,7 +15,7 @@
     "theme_index": 1
   },
   "total_pages": 6521,
-  "internal_links": 301775,
+  "internal_links": 303428,
   "stock_count": 5598,
   "industry_count": 125,
   "theme_count": 488,
